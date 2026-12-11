@@ -16,7 +16,7 @@ Dataset Summary
 * Records: 10,000 orders 
 * Columns: 13 fields 
 * Date Range: January 2024 – August 2026 
-* Currency & Units: Indian Rupees (‘?’) and order ‘Quantity’
+* Currency & Units: Indian Rupees  and order ‘Quantity’
   
 KPI Summary
 
